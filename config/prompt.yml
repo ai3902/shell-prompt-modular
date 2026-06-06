@@ -1,0 +1,19 @@
+# Prompt layout. Read by prompt.sh when the shell starts.
+separator: " "
+prompt: "$"
+
+segments:
+  - exit
+  - git
+  - cwd
+
+colors:
+  exit_ok: "32"
+  exit_fail: "31"
+  git_clean: "36"
+  git_dirty: "33"
+  cwd: "34"
+
+git:
+  show_stash: 1
+  max_branch_len: 24
