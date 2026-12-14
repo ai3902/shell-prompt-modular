@@ -102,6 +102,9 @@ segment_checks() {
   assert_contains "exit segment err" "err:42" "$out"
   assert_contains "exit segment err colour" "31" "$out"
 
+  out=$(prompt_segment_cwd)
+  assert_contains "cwd segment colour" "34" "$out"
+
   GIT_MAX_BRANCH=8
   assert_eq "trim long branch" "feature~" "$(_prompt_git_trim feature/long-name)"
   GIT_MAX_BRANCH=24
